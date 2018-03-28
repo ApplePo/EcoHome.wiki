@@ -1,4 +1,4 @@
-<html><head>Добро пожаловать! 
+<html><head>Добро пожаловать!<head/>
 <link rel="stylesheet" type="text/css" href="style1.css">
 </head>
 <body bgcolor="#007700" TEXT="lawngreen">
@@ -10,7 +10,7 @@
 <a href="page2.html">Страница 2</a>
 <a href="page3.html">Страница 3</a>
 <a href="page4.html">Страница 4</a>
-<a href="page5.html">Страница 5</a># # ### 
+<a href="page5.html">Страница 5</a>
 </div>
 <div id="main">
 <h1 align="center">Экология жилья</h1>
